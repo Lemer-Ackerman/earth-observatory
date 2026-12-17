@@ -77,6 +77,13 @@ body {
 .tb {
   display: inline-flex; align-items: center; gap: .4375rem;
   font: 400 .625rem/1 var(--mono); letter-spacing: var(--t-label); text-transform: uppercase;
+  text-decoration: none;
+}
+.tb-gh {
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.gh-ic {
+  width: .95rem; height: .95rem; display: inline-block; vertical-align: middle; fill: currentColor;
 }
 
 /* ── 遥测：左下 ─────────────────────────────────────────────── */
